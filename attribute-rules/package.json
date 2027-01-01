@@ -6,12 +6,12 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@arcgis/core": "^5.1.27"
+    "@arcgis/core": "^5.2.13"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@ugrc/tsconfigs": "1.0.4",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.12"
   }
 }
